@@ -1,5 +1,6 @@
 #!/bin/bash
 #This is my first exercise :)
+#Write a Bash script that checks whether an entered number is positive, negative, or zero.
 read -p "Please enter a number:" MYNUMBER
 
 if [ "$MYNUMBER" -eq 0 ]
